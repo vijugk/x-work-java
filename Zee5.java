@@ -1,9 +1,0 @@
-class Zee5{
-public static void main(String[] args){
-String KannadaMovies[] = {"45 (Kannada)","Sirai (Kannada audio)","House Mates (Kannada dub)","Maaman","Mastiii 4","Saali Mohabbat","Anaconda","Charchaugh","Gurram Paapi Reddy","Pyasi Maina","Karo Na Pyaar (Kannada dub)","Detective Sherdil (Kannada dub)","Love, Sitara","Safia/Safdar","Rangbaaz: The Bihar Chapter","Prema Vimanam","Republic","Parasakthi","Saali Mohabbat","JSK - Janaki V vs State of Kerala"}
-String HindiMovies[] = {"Safia/Safdar","Mrs.","Detective Sherdil","Love, Sitara","Rangbaaz: The Bihar Chapter","Raksha Bandhan","The Kashmir Files","Chhatriwali","Salaam Venky","Khuda Haafiz Chapter 2: Agni Pariksha","Dharmaveer: Mukkam Post Thane","Tadka","Attack: Part 1","Rashtra Kavach Om","Kaalidhar Laapata","Costao","Qismat2","Guest House: Midnight 12 o'Clock","Karo Na Pyaar","Pyasi Maina"}
-String TamilMovies[] = {"Parasakthi","Sirai","House Mates","Maaman","Devil's Double Next Level","Middle Class","Mask","Mastiii 4","Karo Na Pyaar","Guest House: Midnight 12 o'Clock","Pyasi Maina","45","Charchaughi","Saali Mohabbat","Sirf Ek Bandaa Kaafi Hai","Rangbaaz: The Bihar Chapter","Anaconda","Detective Sherdil","Love, Sitara","Safia/Safdar (Tamil dub)"}
-String TeluguMovies[] = {"Parasakthi","Republic","Prema Vimanam","Mana Shankara Vara Prasad Garu","Gurram Paapi Reddy","Kishkindhapuri","Sankrathiki Vasthunam","Ek Deewane Ki Deewaniyat","Saali Mohabbat","Anaconda","Bombay ","JSK - Janaki V vs State of Kerala","Mastiii 4","Sira","House Mates","Maama","45 ","Charchaughi","Safia/Safda","Rangbaaz: The Bihar Chapter"}
-String Malayalam[]={"JSK - Janaki V vs State of Kerala","Sirai","45 ","Saali Mohabbat","Anacond","Charchaugh","House Mates","Maaman","Mastiii 4 ","Parasakthi","Gurram Paapi Reddy","Karo Na Pyaa","Pyasi Maina","Safia/Safdar","Detective Sherdi","Love, Sitara","Rangbaaz: The Bihar Chapter","Prema Vimanam","Republi","Kishkindhapuri"}
-}
-}
