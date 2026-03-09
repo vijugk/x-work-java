@@ -1,19 +1,55 @@
-class Laptop{
-    static String getProcessor(){
-		System.out.println("Fetching Processor...");
-		return "Intel i5";}
-    static int getRAM(){System.out.println("Fetching RAM...");
-	return 16;}
-    static int getStorage(){
-		System.out.println("Fetching Storage...");
-		return 512;}
-    static double getScreenSize(){
-		System.out.println("Fetching Screen...");
-		return 15.6;}
-    static boolean getBluetooth(){
-		System.out.println("Checking Bluetooth...");
-		return true;}
-    static int getBatteryBackup(){
-		System.out.println("Fetching Battery...");
-		return 8;}
+class Laptop {
+
+    static boolean isConnected;
+    int currentBrightness = 0;
+    static int maxBrightness = 10;
+
+    static boolean onOrOff() {
+
+        if (isConnected == false) {
+            isConnected = true;
+            System.out.println("The Laptop is turned On...");
+        } else {
+            isConnected = false;
+            System.out.println("The Laptop is turned Off...");
+        }
+
+        return isConnected;
+    }
+
+    public void increaseBrightness() {
+
+        System.out.println("increaseBrightness is invoked....");
+
+        if (isConnected == true) {
+
+            if (currentBrightness < maxBrightness) {
+                currentBrightness++;
+                System.out.println("The Current Brightness is " + currentBrightness);
+            } else {
+                System.out.println("Max Brightness Reached...");
+            }
+
+        } else {
+            System.out.println("Gubee... On madu");
+        }
+    }
+
+    public void decreaseBrightness() {
+
+        System.out.println("decreaseBrightness is invoked....");
+
+        if (isConnected == true) {
+
+            if (currentBrightness > 0) {
+                currentBrightness--;
+                System.out.println("The Current Brightness is " + currentBrightness);
+            } else {
+                System.out.println("Brightness already Minimum...");
+            }
+
+        } else {
+            System.out.println("Gubee... On madu");
+        }
+    }
 }
