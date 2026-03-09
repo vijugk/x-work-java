@@ -2,58 +2,38 @@ class Mixer {
 
     // ref
     static boolean isConnected;
-    int currentSpeed = 0;
-    static int maxSpeed = 8;
+    static int currentVolume = 0;
+    static int maxVolume = 8;
 
-    // on/off method
-    static boolean onOrOff() {
+    // functionality
+    static boolean onoroff() {
 
         if (isConnected == false) {
             isConnected = true;
-            System.out.println("The Mixer is turned On...");
+            System.out.println("The Mixer is turned on....");
         } else {
             isConnected = false;
-            System.out.println("The Mixer is turned Off...");
+            System.out.println("The Mixer is turned off...");
         }
 
         return isConnected;
     }
 
-    // increase speed
-    public void increaseSpeed() {
-
-        System.out.println("increaseSpeed is invoked....");
+    public static void increaseVolume() {
 
         if (isConnected == true) {
 
-            if (currentSpeed < maxSpeed) {
-                currentSpeed = currentSpeed + 1;
-                System.out.println("The Current Speed is " + currentSpeed);
+            System.out.println("Proceed to increase volume");
+
+            if (currentVolume < maxVolume) {
+                currentVolume = currentVolume + 1;
+                System.out.println("The Current Volume is " + currentVolume);
             } else {
-                System.out.println("Max Speed Reached....");
+                System.out.println("Max Volume Reached....");
             }
 
         } else {
-            System.out.println("Gubee... On madu");
-        }
-    }
-
-    // decrease speed
-    public void decreaseSpeed() {
-
-        System.out.println("decreaseSpeed is invoked....");
-
-        if (isConnected == true) {
-
-            if (currentSpeed > 0) {
-                currentSpeed = currentSpeed - 1;
-                System.out.println("The Current Speed is " + currentSpeed);
-            } else {
-                System.out.println("Speed is already at Minimum...");
-            }
-
-        } else {
-            System.out.println("Gubee... On madu");
+            System.out.println("Gube...Mixer on madu../.");
         }
     }
 }
